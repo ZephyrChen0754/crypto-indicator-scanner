@@ -1,1 +1,22 @@
-{"name":"crypto-indicator-scanner","version":"1.0.0","description":"加密货币指标筛选器","main":"backend/server.js","scripts":{"start":"node backend/server.js","server":"nodemon backend/server.js","client":"cd frontend && npm start","dev":"concurrently \"npm run server\" \"npm run client\""},"dependencies":{"express":"^4.18.2","axios":"^1.4.0","cors":"^2.8.5","dotenv":"^16.3.1","technicalindicators":"^3.1.0","ws":"^8.14.2"},"devDependencies":{"concurrently":"^8.2.1","nodemon":"^3.0.1"}}
+{
+  "name": "anonymous-voting-app",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "~51.0.0",
+    "expo-image-picker": "~15.0.0",
+    "react": "18.2.0",
+    "react-native": "0.74.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0"
+  },
+  "private": true
+}
